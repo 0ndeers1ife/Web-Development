@@ -1,0 +1,102 @@
+/*#e63946; f1faee; a8dadc; 457b9d; 1d3557;*/
+
+
+body {
+    font: 16px Helvetica, sans-serif;
+    color: #f1faee;
+    background-color: #1d3557;
+    text-align: center;
+    }
+
+nav {
+    background-color: #457b9d;
+    padding: 10px;
+    }   
+                    
+nav a {
+    color: #f1faee;
+    text-decoration: none;
+    margin-right: 20px;
+    }    
+/*From down here is Home Page Style*/
+
+/* Expectations Section Styling */
+.Expectations {
+    color: #fdf0d5;
+    text-align: left;
+}
+
+/*From down here is About me Page Style*/
+
+/*Big HIHI i love being whimsy and jolly yayyyy*/
+.hihi {
+    text-align: left;
+}
+
+tr, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 10px;
+    text-align: center;
+}
+
+h1 {
+    text-align: center;
+    background-color: #598392;
+}
+
+/* Extra Support Class Highlight */
+#ExSup {
+    color: #333;
+    background-color: lightyellow;
+}
+
+/* Lunch Section Styling */
+#lunch {
+    background-color : lightblue;
+    color:#124559
+}
+
+/* Image Section Styling */
+#Ash.reading {
+    display: block;
+  margin: auto;
+  width: 50%;
+}
+
+/* Navigation Bar Styling */
+.navbar {
+    display: flex;
+    justify-content: center;
+    background-color: #e63946;
+    padding: 10px;
+    color: #669bbc;
+}
+
+/* Dreams Section Styling */
+.dreams {
+    color: #fdf0d5;
+    padding: 5px;
+    text-align: left;
+}
+
+/* Strengths Section Styling */
+.strengths {
+    color: #fdf0d5;
+    text-align: left;
+}
+
+/* Purpose Section Styling */
+.purpose {
+    color: #fdf0d5;
+    padding: 20px;
+    text-align: left;
+}
+
+.AshImage {
+  width: 500px;
+  border: 10px solid #a8dadc;
+  padding: 50px;
+  margin: 20px;
+  align-items: center;
+}
